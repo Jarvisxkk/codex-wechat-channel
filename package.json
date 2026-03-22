@@ -1,0 +1,45 @@
+{
+  "name": "codex-wechat-channel",
+  "version": "0.1.0",
+  "description": "Codex 微信桥接器 — 让 Codex 通过微信收发消息",
+  "type": "module",
+  "bin": {
+    "codex-wechat-channel": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check": "npm run build",
+    "smoke:live": "node scripts/smoke-live.mjs",
+    "prepublishOnly": "tsc",
+    "start": "node dist/server.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "keywords": [
+    "codex",
+    "openai",
+    "wechat",
+    "bridge",
+    "ai",
+    "chatbot"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jarvisxkk/codex-wechat-channel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jarvisxkk/codex-wechat-channel/issues"
+  },
+  "homepage": "https://github.com/Jarvisxkk/codex-wechat-channel#readme",
+  "dependencies": {
+    "@types/qrcode": "^1.5.6",
+    "qrcode": "^1.5.4",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
